@@ -1,0 +1,3 @@
+/* Placeholder app.css - prevents 404 during development */
+:root{--primary-gold:#D4AF37}
+img.default-avatar{width:32px;height:32px;border-radius:50%;object-fit:cover}

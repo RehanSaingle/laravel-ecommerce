@@ -1,0 +1,9 @@
+[
+  {"name": "Attar", "slug": "attar", "status": "active", "image": "uploads/categories/1667c9b9-efa5-43a3-bae2-574630ca356c.jpeg"},
+  {"name": "Floral", "slug": "floral", "status": "active", "image": "uploads/categories/ee64a2ce-82f9-46b7-ad09-28400818c5a4.webp"},
+  {"name": "Woody", "slug": "woody", "status": "active", "image": "uploads/categories/1667c9b9-efa5-43a3-bae2-574630ca356c.jpeg"},
+  {"name": "Citrus", "slug": "citrus", "status": "active", "image": "uploads/categories/ee64a2ce-82f9-46b7-ad09-28400818c5a4.webp"},
+  {"name": "Oriental", "slug": "oriental", "status": "active", "image": "uploads/categories/1667c9b9-efa5-43a3-bae2-574630ca356c.jpeg"},
+  {"name": "Fresh", "slug": "fresh", "status": "active", "image": "uploads/categories/ee64a2ce-82f9-46b7-ad09-28400818c5a4.webp"},
+  {"name": "Musk", "slug": "musk", "status": "active", "image": "uploads/categories/1667c9b9-efa5-43a3-bae2-574630ca356c.jpeg"}
+]
